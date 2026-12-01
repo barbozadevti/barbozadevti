@@ -4,15 +4,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-claro.svg">
-  <img src="assets/banner-escuro.svg" alt="Rafael Barboza S. Portinho · Desenvolvedor .NET e Java · Back-end · Banco de Dados · BI" width="100%">
+  <img src="assets/banner-escuro.svg" alt="Rafael B Santos Portinho · Desenvolvedor Full Stack · ênfase em Back-end · Banco de Dados" width="100%">
 </picture>
 
 [Português](#português) · [English](#english)
 
-<!-- CONTATOS: preencher com os links autorizados
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-barboza-santos)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.portinhoadv@gmail.com)
 
 </div>
 
@@ -22,11 +20,14 @@
 
 ### Sobre mim
 
-Sou analista e desenvolvedor de sistemas, com experiência em **liderança técnica no setor público**. Construo aplicações web completas, do banco de dados à interface, com **C#/.NET**, **Java/Spring** e **Python**, e uso dados para apoiar decisões.
+Sou **desenvolvedor full stack com ênfase em back-end**. Construo aplicações web completas, do banco de dados à interface, com **Java/Spring Boot**, **C#/.NET** e **Python/FastAPI** no back-end e **React, Next.js e TypeScript** no front-end. Desde 2023 entrego sites, sistemas sob medida, integrações e automações para clientes reais, e já atuei no desenvolvimento de sistemas do setor público.
+
+> 📌 **Em números:** 10 sistemas completos e públicos aqui no GitHub · biblioteca com 391 testes e **100% de nota de mutação** · especialista em Banco de Dados com certificação de DBA pelo IFRS (aproveitamento de 92,8%)
 
 Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho formação em Direito com especialização em **Proteção de Dados**, o que me dá um olhar atento para **LGPD, segurança e conformidade** nos sistemas que desenvolvo.
 
-- 🏛️ Hoje sou pesquisador de projetos em tecnologia na **SEGER-ES**, no Programa INOVA
+- 💼 Desenvolvedor full stack em parceria com a **[Kapixaba Soluções Tecnológicas](https://kapixaba.com.br)**, desde 2023
+- 🏛️ Pesquisador de projetos de tecnologia (FAPES / **SEGER-ES**), no Programa INOVA
 - 🎓 Estou no último período de **Sistemas de Informação**
 - 🧭 Organizo cada projeto com **Lean Inception**: visão, personas, jornadas e MVP antes do código
 
@@ -55,12 +56,14 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
 <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON">
 
 **Banco de dados**
 <br>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="NoSQL">
 <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway">
@@ -82,6 +85,12 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 <img src="https://img.shields.io/badge/Stryker.NET-E74C3C?style=flat-square" alt="Stryker.NET">
 <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5">
 <img src="https://img.shields.io/badge/Testes_de_integração-555555?style=flat-square" alt="Testes de integração">
+
+**Automação e IA**
+<br>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+<img src="https://img.shields.io/badge/Chatbots_WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Chatbots para WhatsApp">
+<img src="https://img.shields.io/badge/Webhooks-555555?style=flat-square" alt="Webhooks">
 
 **Dados e BI**
 <br>
@@ -106,17 +115,29 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 | [**Sistema de Hospedagem**](https://github.com/barbozadevti/sistema-hospedagem-completo) | Hóspedes, suítes e reservas, com cálculo automático de estadia | C# · ASP.NET Core · JavaScript |
 | [**PhoneForge**](https://github.com/barbozadevti/phoneforge-dotnet) | Gerenciador de celulares que demonstra POO: abstração, herança e polimorfismo | C# · .NET 9 · Minimal API · JavaScript |
 
+### Trabalhos para clientes
+
+| Trabalho | O que é | Stack |
+|---|---|---|
+| [**Cartão digital Kapixaba**](https://github.com/barbozadevti/kapixaba-cartao) | Cartão digital interativo da Kapixaba Soluções Tecnológicas: WhatsApp, site, portfólio, e-mail, salvar contato (.vcf) e compartilhar | HTML · Tailwind · JavaScript |
+| [**Cartão digital Drª Kátia Portinho**](https://barbozadevti.github.io/katia-cartao/) | Cartão digital de consultório: agendamento por WhatsApp em três consultórios, site, salvar contato e compartilhar ([código](https://github.com/barbozadevti/katia-cartao)) | HTML · Tailwind · JavaScript · GitHub Pages |
+
 ### Experiência
 
-**Pesquisador de Projetos em Tecnologia**: SEGER-ES (Secretaria de Gestão e Recursos Humanos) · *2024 – atual*
-- Monitoramento e avaliação do **Programa INOVA SEGER** (Smart-Gov / Geinov)
-- Acompanhamento de indicadores de inovação e eficiência administrativa e avaliação de resultados de políticas públicas
+**Desenvolvedor Full Stack · Parceiro (prestação de serviços)**: [Kapixaba Soluções Tecnológicas](https://kapixaba.com.br) · *2023 – atual*
+- Sistemas web sob medida para clientes: painéis administrativos, cadastro de clientes, ordens de serviço e relatórios gerenciais
+- Sites institucionais e landing pages responsivos com React/Next.js, com foco em desempenho e SEO
+- Integrações por APIs REST e webhooks (meios de pagamento e bancos de dados) e automação de atendimento via WhatsApp com n8n e chatbots com IA
 
-**Supervisor de TI**: SEJUS-ES (Secretaria de Estado da Justiça) · *nov/2023 – dez/2024*
-- Liderança da equipe de desenvolvimento de soluções para processos internos
-- Supervisão de projetos de infraestrutura e da continuidade dos serviços
-- Análise e revisão de contratos de TI, garantindo conformidade regulatória e políticas de segurança
-- Implantação de práticas de otimização dos sistemas corporativos
+**Pesquisador de Projetos de Tecnologia**: FAPES / SEGER-ES (Governo do Estado do Espírito Santo) · *nov/2025 – atual*
+- Monitoramento e avaliação do **Programa INOVA SEGER** (Geinov): estruturação e análise de dados de indicadores de inovação e eficiência para apoiar a decisão dos gestores
+
+**Supervisor de TI (cargo comissionado) · Desenvolvimento de sistemas**: SEJUS-ES (Secretaria de Estado da Justiça) · *nov/2023 – dez/2024*
+- Atuação em conjunto com a equipe de desenvolvimento e programação nas soluções que apoiam os processos internos da secretaria e na otimização dos sistemas corporativos
+- Acompanhamento de projetos de infraestrutura e da continuidade dos serviços; apoio à análise de contratos de TI quanto à conformidade e à segurança da informação
+
+**Estagiário de Análise e Desenvolvimento de Sistemas**: SEGER-ES / GESIS · *set/2022 – nov/2023*
+- Suporte a ambientes de TI, sistemas de segurança e rede local
 
 ### Formação
 
@@ -131,6 +152,8 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 
 | Curso | Instituição | Ano |
 |---|---|---|
+| **Administrador de Banco de Dados** (200h, aproveitamento de 92,8%) | IFRS | 2026 |
+| **Formação TypeScript Fullstack Developer** | DIO | em andamento |
 | Formação .NET Developer (93h) | DIO | 2025 |
 | SQL e NoSQL | DIO | 2025 |
 | Formação HTML Developer | DIO | 2025 |
@@ -149,21 +172,25 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 
 ### About me
 
-I'm a systems analyst and developer with experience in **technical leadership in the public sector**. I build complete web applications, from the database to the user interface, with **C#/.NET**, **Java/Spring** and **Python**, and I use data to support decision-making.
+I'm a **full-stack developer with a back-end focus**. I build complete web applications, from the database to the user interface, with **Java/Spring Boot**, **C#/.NET** and **Python/FastAPI** on the back end and **React, Next.js and TypeScript** on the front end. Since 2023 I've been delivering websites, custom systems, integrations and automations to real clients, and I've worked on systems development in the public sector.
+
+> 📌 **By the numbers:** 10 complete, public systems here on GitHub · a library with 391 tests and a **100% mutation score** · database specialist with a DBA certification from IFRS (92.8% score)
 
 I hold postgraduate degrees in **Databases** and **IT Management**. I also have a Law degree with a specialization in **Data Protection**, which gives me a sharp eye for **privacy (LGPD/GDPR), security and compliance** in the systems I build.
 
-- 🏛️ Currently a technology projects researcher at **SEGER-ES** (Espírito Santo State Department of Management), in the INOVA Program
+- 💼 Full-stack developer in partnership with **[Kapixaba Soluções Tecnológicas](https://kapixaba.com.br)** since 2023
+- 🏛️ Technology projects researcher (FAPES / **SEGER-ES**, Espírito Santo State Government), in the INOVA Program
 - 🎓 In the final semester of a **B.Sc. in Information Systems**
 - 🧭 I plan every project with **Lean Inception**: vision, personas, user journeys and MVP before writing code
 
 ### Tech stack
 
 **Back-end:** C#, .NET 9, ASP.NET Core, Entity Framework Core, Dapper, Java 21, Spring Boot, Spring Security, JPA/Hibernate, Python, FastAPI, JWT, OpenAPI
-**Front-end:** HTML5, CSS3, JavaScript, TypeScript, React, JSON
-**Databases:** SQL Server, PostgreSQL, SQLite, NoSQL, Flyway
+**Front-end:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, JSON
+**Databases:** SQL Server, PostgreSQL, MySQL, SQLite, NoSQL, Flyway
 **Deploy & DevOps:** Git, GitHub Actions, Docker, Azure, Bicep, Render, Maven
 **Quality & testing:** xUnit, JUnit 5, FsCheck (property-based testing), Stryker.NET (mutation testing), integration tests
+**Automation & AI:** n8n, WhatsApp chatbots, LLM integration, webhooks
 **Data & BI:** Power BI, SAS Viya
 
 ### Featured projects
@@ -184,17 +211,29 @@ I hold postgraduate degrees in **Databases** and **IT Management**. I also have 
 | [**Hotel Booking System**](https://github.com/barbozadevti/sistema-hospedagem-completo) | Guests, suites and bookings with automatic stay pricing | C# · ASP.NET Core · JavaScript |
 | [**PhoneForge**](https://github.com/barbozadevti/phoneforge-dotnet) | Phone manager showcasing OOP: abstraction, inheritance and polymorphism | C# · .NET 9 · Minimal API · JavaScript |
 
+### Client work
+
+| Work | What it is | Stack |
+|---|---|---|
+| [**Kapixaba digital card**](https://github.com/barbozadevti/kapixaba-cartao) | Interactive digital business card for Kapixaba Soluções Tecnológicas: WhatsApp, website, portfolio, e-mail, save contact (.vcf) and share | HTML · Tailwind · JavaScript |
+| [**Dr. Kátia Portinho digital card**](https://barbozadevti.github.io/katia-cartao/) | Medical office digital card: WhatsApp booking for three offices, website, save contact and share ([source](https://github.com/barbozadevti/katia-cartao)) | HTML · Tailwind · JavaScript · GitHub Pages |
+
 ### Experience
 
-**Technology Projects Researcher**: SEGER-ES (State Department of Management and Human Resources) · *2024 – present*
-- Monitoring and evaluation of the **INOVA SEGER Program** (Smart-Gov / Geinov)
-- Tracking innovation and administrative-efficiency indicators and evaluating public policy outcomes
+**Full-Stack Developer · Partner (contractor)**: [Kapixaba Soluções Tecnológicas](https://kapixaba.com.br) · *2023 – present*
+- Custom web systems for clients: admin dashboards, customer records, work orders and management reports
+- Responsive corporate websites and landing pages with React/Next.js, focused on performance and SEO
+- Integrations through REST APIs and webhooks (payment providers and databases) and WhatsApp customer-service automation with n8n and AI chatbots
 
-**IT Supervisor**: SEJUS-ES (State Department of Justice) · *Nov 2023 – Dec 2024*
-- Led the development team building solutions for internal processes
-- Supervised infrastructure projects and service continuity
-- Reviewed IT contracts for regulatory compliance and security policies
-- Introduced practices to optimize corporate systems
+**Technology Projects Researcher**: FAPES / SEGER-ES (Espírito Santo State Government) · *Nov 2025 – present*
+- Monitoring and evaluation of the **INOVA SEGER Program** (Geinov): structuring and analyzing innovation and efficiency indicators to support managers' decisions
+
+**IT Supervisor (appointed position) · Systems development**: SEJUS-ES (State Department of Justice) · *Nov 2023 – Dec 2024*
+- Worked alongside the development and programming team on solutions supporting the department's internal processes and on optimizing corporate systems
+- Followed infrastructure projects and service continuity; supported the review of IT contracts for compliance and information security
+
+**Systems Analysis and Development Intern**: SEGER-ES / GESIS · *Sep 2022 – Nov 2023*
+- Support for IT environments, security systems and the local network
 
 ### Education
 
@@ -207,4 +246,4 @@ I hold postgraduate degrees in **Databases** and **IT Management**. I also have 
 
 ### Certifications
 
-.NET Developer (DIO, 2025) · SQL & NoSQL (DIO, 2025) · HTML Developer (DIO, 2025) · JavaScript (DIO, 2025) · Git, CI/CD, DevOps & Docker (DIO, 2024) · Power BI (DIO, 2024) · Python (DIO, 2023) · SAS Viya for Beginners (SAS Education Brazil, 2026) · Project Management (USP / Veduca, 2025) · Lean Inception in Public Administration (ENAP, 2023) · UX in Digital Public Services (ENAP, 2023)
+**Database Administrator** (IFRS, 2026, 200h, 92.8% score) · **TypeScript Fullstack Developer** (DIO, in progress) · .NET Developer (DIO, 2025) · SQL & NoSQL (DIO, 2025) · HTML Developer (DIO, 2025) · JavaScript (DIO, 2025) · Git, CI/CD, DevOps & Docker (DIO, 2024) · Power BI (DIO, 2024) · Python (DIO, 2023) · SAS Viya for Beginners (SAS Education Brazil, 2026) · Project Management (USP / Veduca, 2025) · Lean Inception in Public Administration (ENAP, 2023) · UX in Digital Public Services (ENAP, 2023)
