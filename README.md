@@ -152,6 +152,7 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 
 | Curso | Instituição | Ano |
 |---|---|---|
+| **Programador Web** (200h, aproveitamento de 95,55%: HTML, CSS, JavaScript, banco de dados e projetos de sistemas web) | IFRS | 2026 |
 | **Administrador de Banco de Dados** (200h, aproveitamento de 92,8%) | IFRS | 2026 |
 | **Formação TypeScript Fullstack Developer** | DIO | em andamento |
 | Formação .NET Developer (93h) | DIO | 2025 |
@@ -246,4 +247,4 @@ I hold postgraduate degrees in **Databases** and **IT Management**. I also have 
 
 ### Certifications
 
-**Database Administrator** (IFRS, 2026, 200h, 92.8% score) · **TypeScript Fullstack Developer** (DIO, in progress) · .NET Developer (DIO, 2025) · SQL & NoSQL (DIO, 2025) · HTML Developer (DIO, 2025) · JavaScript (DIO, 2025) · Git, CI/CD, DevOps & Docker (DIO, 2024) · Power BI (DIO, 2024) · Python (DIO, 2023) · SAS Viya for Beginners (SAS Education Brazil, 2026) · Project Management (USP / Veduca, 2025) · Lean Inception in Public Administration (ENAP, 2023) · UX in Digital Public Services (ENAP, 2023)
+**Web Developer** (IFRS, 2026, 200h, 95.55% score) · **Database Administrator** (IFRS, 2026, 200h, 92.8% score) · **TypeScript Fullstack Developer** (DIO, in progress) · .NET Developer (DIO, 2025) · SQL & NoSQL (DIO, 2025) · HTML Developer (DIO, 2025) · JavaScript (DIO, 2025) · Git, CI/CD, DevOps & Docker (DIO, 2024) · Power BI (DIO, 2024) · Python (DIO, 2023) · SAS Viya for Beginners (SAS Education Brazil, 2026) · Project Management (USP / Veduca, 2025) · Lean Inception in Public Administration (ENAP, 2023) · UX in Digital Public Services (ENAP, 2023)
