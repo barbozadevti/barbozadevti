@@ -12,11 +12,27 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-barboza-santos)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.portinhoadv@gmail.com)
 
+[![Currículo em PDF](https://img.shields.io/badge/Curr%C3%ADculo-Portugu%C3%AAs_(PDF)-0B2545?style=for-the-badge)](curriculo/Rafael-Portinho-Curriculo-PT.pdf)
+[![Resume in PDF](https://img.shields.io/badge/Resume-English_(PDF)-1D4E89?style=for-the-badge)](curriculo/Rafael-Portinho-Resume-EN.pdf)
+
 </div>
 
 ---
 
 ## Português
+
+### Para quem decide
+
+| Problema do negócio | O que construí para resolver | Veja |
+|---|---|---|
+| "Meu mês vai dar lucro?" | **Bússola**: projeção do mês, ponto de equilíbrio e o que fazer hoje | [**▶ testar agora**](https://barbozadevti.github.io/bussola/) |
+| "Quais clientes vou perder?" | **Pulso**: risco de cancelamento com os motivos e a receita em jogo | [código](https://github.com/barbozadevti/pulso) |
+| "Consigo contratar dentro do orçamento?" | **Crivo**: triagem pelo orçamento, suplentes e funil de seleção | [código](https://github.com/barbozadevti/crivo) |
+| "O dinheiro e os dados do cliente estão seguros?" | **Cofre**: banco digital com antifraude explicável, perfis e auditoria | [código](https://github.com/barbozadevti/cofre) |
+| "Meu RH está dentro da LGPD?" | **Crachá**: acesso por perfil, férias com aprovação e histórico de cada mudança | [código](https://github.com/barbozadevti/cracha) |
+| "Como treinar e acompanhar a equipe?" | **Jornada**: trilhas, ranking e certificado verificável | [**▶ ver apresentação**](https://barbozadevti.github.io/jornada/) |
+
+<sub>São sistemas de portfólio, com dados fictícios, e código aberto para avaliação. Os trabalhos para clientes estão mais abaixo.</sub>
 
 ### Sobre mim
 
@@ -40,6 +56,7 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core">
 <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core">
 <img src="https://img.shields.io/badge/Dapper-555555?style=flat-square" alt="Dapper">
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
 <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21">
@@ -172,6 +189,19 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 
 ## English
 
+### For decision makers
+
+| Business problem | What I built to solve it | See it |
+|---|---|---|
+| "Will this month be profitable?" | **Bússola**: month forecast, break-even point and what to do today | [**▶ live demo**](https://barbozadevti.github.io/bussola/) |
+| "Which customers am I about to lose?" | **Pulso**: churn risk with reasons and the revenue at stake | [code](https://github.com/barbozadevti/pulso) |
+| "Can we hire within budget?" | **Crivo**: budget-based screening, backup candidates and hiring pipeline | [code](https://github.com/barbozadevti/crivo) |
+| "Are customers' money and data safe?" | **Cofre**: digital bank with explainable fraud scoring, roles and audit trail | [code](https://github.com/barbozadevti/cofre) |
+| "Is HR compliant with privacy law?" | **Crachá**: role-based access, leave approval and a history of every change | [code](https://github.com/barbozadevti/cracha) |
+| "How do we train and track the team?" | **Jornada**: learning paths, ranking and verifiable certificates | [**▶ presentation**](https://barbozadevti.github.io/jornada/) |
+
+<sub>Portfolio systems with sample data and open code for review (interfaces in Portuguese). Client work is listed below.</sub>
+
 ### About me
 
 I'm a **full-stack developer with a back-end focus**. I build complete web applications, from the database to the user interface, with **Java/Spring Boot**, **C#/.NET** and **Python/FastAPI** on the back end and **React, Next.js and TypeScript** on the front end. Since 2023 I've been delivering websites, custom systems, integrations and automations to real clients, and I've worked on systems development in the public sector.
@@ -187,7 +217,7 @@ I hold postgraduate degrees in **Databases** and **IT Management**. I also have 
 
 ### Tech stack
 
-**Back-end:** C#, .NET 9, ASP.NET Core, Entity Framework Core, Dapper, Java 21, Spring Boot, Spring Security, JPA/Hibernate, Python, FastAPI, JWT, OpenAPI
+**Back-end:** C#, .NET 9, ASP.NET Core, Entity Framework Core, Dapper, Java 21, Spring Boot, Spring Security, JPA/Hibernate, Python, FastAPI, Node.js, JWT, OpenAPI
 **Front-end:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, JSON
 **Databases:** SQL Server, PostgreSQL, MySQL, SQLite, NoSQL, Flyway
 **Deploy & DevOps:** Git, GitHub Actions, Docker, Azure, Bicep, Render, Maven
