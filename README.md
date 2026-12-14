@@ -22,7 +22,7 @@
 
 Sou **desenvolvedor full stack com ênfase em back-end**. Construo aplicações web completas, do banco de dados à interface, com **Java/Spring Boot**, **C#/.NET** e **Python/FastAPI** no back-end e **React, Next.js e TypeScript** no front-end. Desde 2023 entrego sites, sistemas sob medida, integrações e automações para clientes reais, e já atuei no desenvolvimento de sistemas do setor público.
 
-> 📌 **Em números:** 10 sistemas completos e públicos aqui no GitHub · biblioteca com 391 testes e **100% de nota de mutação** · especialista em Banco de Dados com certificação de DBA pelo IFRS (aproveitamento de 92,8%)
+> 📌 **Em números:** 11 sistemas completos e públicos aqui no GitHub · biblioteca com 391 testes e **100% de nota de mutação** · especialista em Banco de Dados com certificação de DBA pelo IFRS (aproveitamento de 92,8%)
 
 Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho formação em Direito com especialização em **Proteção de Dados**, o que me dá um olhar atento para **LGPD, segurança e conformidade** nos sistemas que desenvolvo.
 
@@ -176,7 +176,7 @@ Sou especialista em **Banco de Dados** e em **Gestão de TI**. Também tenho for
 
 I'm a **full-stack developer with a back-end focus**. I build complete web applications, from the database to the user interface, with **Java/Spring Boot**, **C#/.NET** and **Python/FastAPI** on the back end and **React, Next.js and TypeScript** on the front end. Since 2023 I've been delivering websites, custom systems, integrations and automations to real clients, and I've worked on systems development in the public sector.
 
-> 📌 **By the numbers:** 10 complete, public systems here on GitHub · a library with 391 tests and a **100% mutation score** · database specialist with a DBA certification from IFRS (92.8% score)
+> 📌 **By the numbers:** 11 complete, public systems here on GitHub · a library with 391 tests and a **100% mutation score** · database specialist with a DBA certification from IFRS (92.8% score)
 
 I hold postgraduate degrees in **Databases** and **IT Management**. I also have a Law degree with a specialization in **Data Protection**, which gives me a sharp eye for **privacy (LGPD/GDPR), security and compliance** in the systems I build.
 
